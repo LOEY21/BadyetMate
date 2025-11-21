@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "145191718542",
+    "project_id": "sia-l-8e23d",
+    "storage_bucket": "sia-l-8e23d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:145191718542:android:22644939fd3d10bb22c3df",
+        "android_client_info": {
+          "package_name": "com.BadgetMate.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCuVesfATIUThkl6RbzFhhdut-GGP-GfTQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

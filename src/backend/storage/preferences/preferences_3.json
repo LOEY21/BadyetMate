@@ -1,0 +1,21 @@
+{
+    "accessibility": {
+        "highContrast": false,
+        "fontSize": "normal",
+        "reducedMotion": false,
+        "focusIndicators": true,
+        "colorBlindMode": "none",
+        "largerClickTargets": false,
+        "stickyKeys": false,
+        "slowKeys": false,
+        "simplifiedInterface": false,
+        "readingAssistance": false,
+        "autoComplete": true,
+        "soundFeedback": true,
+        "voiceAnnouncements": false,
+        "hapticFeedback": true,
+        "language": "en",
+        "region": "PH",
+        "currencyReading": true
+    }
+}

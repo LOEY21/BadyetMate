@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">BadyetMate</string>
+    <string name="title_activity_main">BadyetMate</string>
+    <string name="package_name">com.BadgetMate.app</string>
+    <string name="custom_url_scheme">com.BadgetMate.app</string>
+</resources>

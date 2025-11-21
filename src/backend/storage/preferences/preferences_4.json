@@ -1,0 +1,21 @@
+{
+    "theme": "system",
+    "notifications": {
+        "budgetAlerts": true,
+        "goalReminders": true,
+        "debtReminders": true,
+        "weeklyReports": true,
+        "pushNotifications": true,
+        "emailNotifications": false
+    },
+    "privacy": {
+        "shareUsageData": false,
+        "shareFinancialInsights": false,
+        "allowAnalytics": true
+    },
+    "display": {
+        "showBalance": true,
+        "hideAmountsInRecents": false,
+        "compactView": false
+    }
+}
